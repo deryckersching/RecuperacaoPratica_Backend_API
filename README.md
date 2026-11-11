@@ -127,7 +127,9 @@ npm install node nodemon express dotenv mysql2
 
 ![.env.example]({A1E766EE-FF64-4753-B8A6-82D4A45D0376}.png)
 
-5. Execute `npm run dev` para desenvolvimento ou `npm start` para execução normal;
+5. Execute `npm run dev` para desenvolvimento ou `npm start` para execução normal; Exemplo no terminal de como fica após a execução do comando :
+
+![npm start]({96919DA4-A1E2-49F4-A98B-93A12C932171}.png)
 
 6. No terminal aparecerá : A API ficará disponível em `http://localhost:3033`.
 
