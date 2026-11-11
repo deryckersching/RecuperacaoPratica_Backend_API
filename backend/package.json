@@ -1,0 +1,28 @@
+{
+  "name": "recuperacaopratica_backend_api",
+  "version": "1.0.0",
+  "description": "![DER]({064D2536-5DD6-416B-987A-9497876CBCB9}.png)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deryckersching/RecuperacaoPratica_Backend_API.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/deryckersching/RecuperacaoPratica_Backend_API/issues"
+  },
+  "homepage": "https://github.com/deryckersching/RecuperacaoPratica_Backend_API#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.24.6"
+  },
+  "devDependencies": {}
+}
